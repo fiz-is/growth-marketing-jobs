@@ -2,7 +2,7 @@
 
 Growth Marketing Jobs is a focused job board for growth marketing, performance marketing, CRO, SEO, lifecycle, analytics, and web growth roles.
 
-Live site: <a href="https://www.growthmarketingjobs.xyz/" rel="nofollow">Growth Marketing Jobs</a>
+Live site: [Growth Marketing Jobs](https://www.growthmarketingjobs.xyz/)
 
 ## What it covers
 
